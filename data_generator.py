@@ -6,6 +6,7 @@ conn = sqlite3.connect("city.db")
 cursor = conn.cursor()
 
 # Locations (IMPORTANT: multiple cities, not just one)
+
 locations = [
     "Park Circus",
     "Sealdah",
@@ -14,8 +15,7 @@ locations = [
     "Salt Lake",
     "New Town",
     "Gariahat",
-    "EM Bypass"
-]
+    "EM Bypass"]
 
 # Generate data
 for i in range(500):
